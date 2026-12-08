@@ -29,3 +29,6 @@ University-style institutional header, grouped navigation, wordmark, serif edito
 
 ## Platform attribution
 All public pages include a restrained “Powered by Becomuna” footer credit alongside, but distinct from, GTCDC partnership attribution. This is the requested platform brand placement; live Becomuna API integration remains pending. The text is not linked until an official public Becomuna destination is confirmed, and is not an official logo asset.
+
+## Homepage editorial and social previews
+Homepage uses a new full-width editorial learning photograph, with a responsive purple gradient/solid text region, consistent chevron alignment and compact launch messaging. The image is a Pexels illustration, not actual SHCU learners. Social metadata uses unique canonical URLs, titles/descriptions, large image cards, and explicit image alternative text. The initial photographs are external assets pending dedicated branded images and live crawler validation.
