@@ -1,0 +1,12 @@
+"use strict";
+document.addEventListener("DOMContentLoaded",()=>{
+ const groups=[...document.querySelectorAll(".navgroup")];
+ groups.forEach(g=>g.addEventListener("toggle",()=>{if(g.open)groups.filter(x=>x!==g).forEach(x=>x.open=false)}));
+ document.addEventListener("click",e=>groups.forEach(g=>{if(!g.contains(e.target))g.open=false}));
+ document.addEventListener("keydown",e=>{if(e.key==="Escape")groups.forEach(g=>{if(g.open){g.open=false;g.querySelector("summary").focus()}})});
+ const filter=document.querySelector("#class-filter");
+ if(filter){filter.closest(".catalog-search").hidden=false;const cards=[...document.querySelectorAll(".catalog-section .course")];const more=document.querySelector(".catalog-section .more");const update=()=>{const q=filter.value.trim().toLowerCase();let count=0;cards.forEach(c=>{c.hidden=!c.textContent.toLowerCase().includes(q);if(!c.hidden)count++});if(more)more.hidden=Boolean(q);document.querySelector("#filter-status").textContent=count+" of "+cards.length+" classes"};filter.addEventListener("input",update);update()}
+ const search=document.querySelector("#site-search");
+ if(search){const input=search.querySelector("input");const rows=[...document.querySelectorAll(".search-results li")];const run=()=>{const q=input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let n=0;rows.forEach(row=>{row.hidden=!q.every(word=>(row.textContent+" "+row.dataset.terms).toLowerCase().includes(word));if(!row.hidden)n++});document.querySelector("#search-status").textContent=q.length?n+" matching pages":"Browse all "+rows.length+" pages."};input.value=new URLSearchParams(location.search).get("q")||"";search.addEventListener("submit",e=>{e.preventDefault();history.replaceState(null,"","?q="+encodeURIComponent(input.value));run()});input.addEventListener("input",run);run()}
+ document.querySelectorAll("[data-share]").forEach(a=>a.addEventListener("click",async e=>{if(!navigator.share&&!navigator.clipboard)return;e.preventDefault();const status=document.querySelector(".share-status");try{if(navigator.share){await navigator.share({title:document.title,url:location.href});if(status)status.textContent="Class shared."}else{await navigator.clipboard.writeText(location.href);if(status)status.textContent="Class link copied."}}catch(error){if(error.name==="AbortError")return;if(status)status.textContent="Unable to share automatically. Copy the page address or use email.";a.removeAttribute("data-share");a.onclick=null}}));
+});
