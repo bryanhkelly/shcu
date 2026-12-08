@@ -32,3 +32,6 @@ All public pages include a restrained “Powered by Becomuna” footer credit al
 
 ## Homepage editorial and social previews
 Homepage uses a new full-width editorial learning photograph, with a responsive purple gradient/solid text region, consistent chevron alignment and compact launch messaging. The image is a Pexels illustration, not actual SHCU learners. Social metadata uses unique canonical URLs, titles/descriptions, large image cards, and explicit image alternative text. All 19 pages now use unique, locally hosted 1200×630 PNG social cards, branded with SHCU, GTCDC and Becomuna. Open Graph and Twitter/X metadata include absolute image URLs, dimensions where supported, image type and alternative text. Live crawler and deployment validation remain pending.
+
+## Homepage campaign refinement
+Replaced the homepage hero with a compact editorial campaign layout, an illustrative Pexels photograph of a diverse adult workshop, live promotional headline and actions, a restrained gold curve, and linked launch facts. The generated concept is a visual design reference, not embedded as a flattened website screenshot. The photograph is a temporary stock placement; exact subject representation and live browser cropping remain to be visually verified. No other pages or class card styles were changed.
