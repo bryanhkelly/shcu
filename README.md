@@ -8,4 +8,4 @@ The Black Church Certificate and Issachar are possible future offerings, not ann
 
 `python -m http.server 8000` and open http://localhost:8000. Static files deploy to the existing Cloudflare Workers site. No separate database or backend. Becomuna is the intended future system of record.
 
-The visual identity is provisional and based on the flyer’s navy/gold palette. The SHCU mark and decorative illustrations are original placeholders, not approved GTCDC or SHCU logos. The uploaded flyer itself and facility photos are not embedded. Preview pages use noindex; this is not access control.
+The visual identity is provisional and based on the Glad Tidings church’s purple/gold palette. The SHCU mark and decorative illustrations are original placeholders, not approved GTCDC or SHCU logos. The uploaded flyer itself and facility photos are not embedded. Leadership biographies link to the official GTCDC team website; listed roles are GTCDC roles, not SHCU appointments. Portrait placeholders are used until approved photos are available. Preview pages use noindex; this is not access control.
