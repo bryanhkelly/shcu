@@ -20,3 +20,6 @@ About Hayward uses the City of Hayward Discover, History and 2040 Vision pages a
 
 ## GTCDC partnership content
 The site identifies GTCDC as the community partner per the stakeholder's direction. Its official homepage (https://www.gtcdc.org/home) and programs directory (https://www.gtcdc.org/programs) support the historical overview, contact details and related program descriptions. GTCDC programs are clearly separated from SHCU classes. The official logo is externally hosted from GTCDC's website; approval for public co-branding and self-hosted assets remains a launch review item. No additional GTCDC partners are represented as SHCU partners.
+
+## Class experience revision
+Homepage and catalog restore icon-driven class cards. Homepage hero uses an illustrative adult-learning photo rather than facility photography (facility images remain in location sections). Class detail pages distinguish confirmed offering details from illustrative topic areas and potential impact; no curriculum, outcomes, certifications or registration dates are asserted. External educational resource links are supplemental, not institutional partnerships. Photo permissions, external image availability and browser viewport verification remain outstanding.
