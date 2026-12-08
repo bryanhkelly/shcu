@@ -1,13 +1,11 @@
 # South Hayward Community University
 
-Custom institutional concept website, independent of Brentwood. Proposed content is for leadership review; no confirmed accreditation, affiliations, admissions or enrollment are represented.
+Independent custom static website for leadership review. GTCDC's supplied Coming Soon flyer is the content source for the announced January classes, free pricing, institutional taglines and location. The AI series has no confirmed session count. Specific dates, registration, instructors, and credentials are not yet available. The flyer does not identify a year, so the public site uses January without adding a year.
 
-## Run locally
+The Black Church Certificate and Issachar are possible future offerings, not announced January classes, and are not published in the site catalog. SHCU does not claim accreditation or confirmed affiliations beyond the GTCDC announcement.
 
-`python -m http.server 8000` from the repository root. Open http://localhost:8000.
+## Local preview
 
-## Scope
+`python -m http.server 8000` and open http://localhost:8000. Static files deploy to the existing Cloudflare Workers site. No separate database or backend. Becomuna is the intended future system of record.
 
-The Black Church Certificate is the sole featured proposed program. Other potential offerings are deferred pending leadership direction. Becomuna remains the intended system of record for future catalog, registration and learner services. No separate database or backend.
-
-Deploy as a static site. Robots directives discourage indexing but do not provide access control. Use access-controlled preview hosting before sharing sensitive materials.
+The visual identity is provisional and based on the flyer’s navy/gold palette. The SHCU mark and decorative illustrations are original placeholders, not approved GTCDC or SHCU logos. The uploaded flyer itself and facility photos are not embedded. Preview pages use noindex; this is not access control.
