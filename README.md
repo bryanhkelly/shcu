@@ -35,3 +35,6 @@ Homepage uses a new full-width editorial learning photograph, with a responsive 
 
 ## Homepage campaign refinement
 Replaced the homepage hero with a compact editorial campaign layout, an illustrative Pexels photograph of a diverse adult workshop, live promotional headline and actions, a restrained gold curve, and linked launch facts. The generated concept is a visual design reference, not embedded as a flattened website screenshot. The photograph is a temporary stock placement; exact subject representation and live browser cropping remain to be visually verified. No other pages or class card styles were changed.
+
+## Approved homepage artwork
+The final user-supplied campaign reference was cropped to its photographic content (1092×519 WebP) so all website text, navigation and controls remain real HTML. Upload the supplied `shcu-hero.webp` to the repository root. The homepage now references that filename and keeps the previous temporary photograph only as a loading-error fallback until the binary asset is present. The intended artwork is AI-generated promotional imagery, not a record of an actual SHCU event. No other pages are modified.
