@@ -26,3 +26,6 @@ Homepage and catalog restore icon-driven class cards. Homepage hero uses an illu
 
 ## SHCU 2.0
 University-style institutional header, grouped navigation, wordmark, serif editorial typography and compact homepage hero. Added learner resources/FAQ, community impact, news/perspectives, three original educational articles, contact and local site search. Class catalog supports local filtering and detail pages support sharing with an email fallback. No enrollment or newsletter backend is connected. Search is a curated local index. Noindex remains enabled for leadership review. The new shield is an original provisional brand mark, not an approved institutional seal. Editorial photos are illustrative and externally hosted. All internal links, anchors, duplicate IDs and single-H1 checks passed on 19 pages at authoring time. Browser rendering, live external links, accessibility conformance and performance require independent verification.
+
+## Platform attribution
+All public pages include a restrained “Powered by Becomuna” footer credit alongside, but distinct from, GTCDC partnership attribution. This is the requested platform brand placement; live Becomuna API integration remains pending. The text is not linked until an official public Becomuna destination is confirmed, and is not an official logo asset.
