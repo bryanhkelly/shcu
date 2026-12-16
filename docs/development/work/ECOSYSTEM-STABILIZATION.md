@@ -45,3 +45,29 @@ The declarative [website draft](shcu-editorial-draft.json) and [brand draft](shc
 ## Source content and intent alignment
 
 Expanded the five subject detail bodies and three editorial articles directly from the existing HTML article regions at 59b15fd45807cfc049903fa9028352fce7e5f6f0; included source topic lists, audience, potential impact and participation language. Existing public schedules and program claims remain drafts. Fixed home description precedence (the reference hero prefers page.description over website.tagline), mapped contact to its canonical contact intent so shared hero/detail actions can find it, and removed the misleading empty expected search results assertion. Editorial headings/list text currently use the existing string-body contract; semantic sections, external resource URLs, contact details, image rights and full page search remain acceptance gaps. Source copy and all route identities remain under institutional review. The pinned reference repository could not be cloned in the available runtime (DNS/network unavailable); its current GitHub reference job still fails before steps start. Full renderer and browser acceptance remain unexecuted. No change to the live HTML or production database.
+
+## Production establishment checkpoint — 2026-12-16
+
+Becomuna registration integration [#193](https://github.com/bryanhkelly/becomuna/pull/193) and the publication authorization candidate [#194](https://github.com/bryanhkelly/becomuna/pull/194) are merged. The latter is not an activated public registration renderer contract. Main's registered migration ledger has been read back through `0091` on the designated primary. The standard administration UI and editable profile database candidate remain in [#195](https://github.com/bryanhkelly/becomuna/pull/195) and [#196](https://github.com/bryanhkelly/becomuna/pull/196).
+
+The production preflight found no SHCU organization and no effective platform establishment permission. The existing platform operator assignment is pending acceptance (`valid_from = infinity`), not missing; the associated self account is active and the native access invitation was previously accepted. Do not bootstrap a duplicate owner, update the role directly, or substitute a synthetic persona. The authenticated assignee must use My profile → Accept role invitation (`/me/role-invitation`) with the privately supplied assignment reference. The canonical acceptance command must succeed before selecting the platform workspace and verifying `establish_organization` in the current session. No account, invitation, assignment or credential identifiers belong in this repository.
+
+### Manual establishment inputs
+
+Use the existing Organizations / organization / site settings experiences. Launch Studio is an optional orchestrator of the same canonical records.
+
+| Field | Proposed initial value | Basis / approval |
+| --- | --- | --- |
+| Organization display name | South Hayward Community University | Existing stakeholder preview |
+| Legal name | Leave unset until confirmed | Do not assume SHCU is a separate incorporated entity |
+| Operation name | South Hayward Community University | Proposed display name |
+| Operation kind | community_learning | Noncredit community education |
+| Site name | Glad Tidings Family Life Complex | Existing announced location; confirm site designation |
+| Site type | physical | Announced in-person location |
+| Site time zone | America/Los_Angeles | Hayward, California |
+| Organization / site route names | shcu / hayward | Proposed immutable app route names; confirm before claiming |
+| Public hostname | shcu.aepistle.com | Proposed only; verify DNS, binding, publication and explicit cutover approval |
+
+Confirm no duplicate institution before creating it. Create the organization, select its authorized workspace, create the community-learning operation, create its site, then read each independently through the canonical SDK. Record real organization, operation and site UUIDs in the authorized workspace/acceptance evidence, not as hardcoded public catalog identifiers. If the workflow stops after an accepted command, reopen the existing record instead of issuing a new create.
+
+Set approved contact, branding, staff and facilities via standard settings as these capabilities become available. Use the source-backed editorial and brand draft for website preparation; do not publish any of the five subjects as open registration until an authorized offering, deployment, class, registration window and site association exist. Confirm scheduling, instructor, capacity and completion requirements separately. Then execute SC-03 and exact public publication readback. No production mutations or public site changes occurred during this checkpoint.
