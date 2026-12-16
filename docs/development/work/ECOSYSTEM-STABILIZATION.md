@@ -8,13 +8,13 @@ Preserve the existing website, purple/gold visual identity, editorial content, n
 
 ## First implementation gate
 
-Establish SHCU through Becomuna's authorized organization/site/Launch Studio workflows in an isolated environment. Capture expected website UUID independently. After compiling the SDK in the Becomuna repository, run:
+Establish actual SHCU through Becomuna's authorized organization/site/Launch Studio workflows in production `becomuna_v1` after the owner completes and verifies pending canonical migrations. Disposable databases are only for synthetic regression. Capture expected website UUID independently. After compiling the SDK in the Becomuna repository, run:
 
 ```sh
 node scripts/check-institution-publication.mjs API_ORIGIN HOSTNAME EXPECTED_WEBSITE_ID
 ````
 
-Use the proposed probe from Becomuna PR #187 only after its verification/merge. The read-only public SDK operation must return the exact authorized website and a current publication/revision; a successful static deployment is not evidence of this. Never invent identifiers. Rehearse an approved preview hostname before the real domain. Validate unknown and withdrawn publications, tenant isolation, responsive navigation and asset permissions in the existing SC-03 scenarios. Use the existing Becomuna live-deployment verification separately for frontend/API compatibility.
+Use the verified probe from Becomuna PR #187 (merged at 5e790230e9222f3d91757515f4665cf059132887). The read-only public SDK operation must return the exact authorized website and a current publication/revision; a successful static deployment is not evidence of this. Never invent identifiers. Use an approved preview hostname/publication before the real domain; do not activate the real domain without approval. Validate unknown and withdrawn publications, tenant isolation, responsive navigation and asset permissions in the existing SC-03 scenarios. Use the existing Becomuna live-deployment verification separately for frontend/API compatibility.
 
 ## Existing website to platform integration mapping
 
@@ -33,3 +33,7 @@ Approve the institution's real identity, branding/GTCDC relationship, publicatio
 ## Acceptance and recovery
 
 Use SC-03 for establishment, publication, authorized staff, catalog, application/admission, registration/waitlist, instruction, attendance/assessment, completion, credentials and reporting. Record exact four-repository source revisions, approved artifact digests and independent evidence in canonical work records. Keep editorial preview available until verified; no production cutover or database mutation authorized by this record. Restore the previous immutable website publication or static preview if a future approved cutover fails. Do not claim operational readiness based on source review alone.
+
+## Draft content preparation
+
+[Website and brand source draft](SHCU-WEBSITE-BRAND-DRAFT.md) maps actual existing preview copy to the canonical Launch brief fields, with approval, asset and navigation gaps kept explicit. It is not an upload schema, competing catalog or new website renderer. Production migration remains owner-operated; no production writes during this preparation.

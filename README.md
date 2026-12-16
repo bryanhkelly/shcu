@@ -41,4 +41,6 @@ The final user-supplied campaign reference was cropped to its photographic conte
 
 ## Becomuna institutional integration
 
-SHCU is now the fourth repository in the owner-authorized WS-ECOSYSTEM-STABILIZATION assignment. This static website remains the stakeholder preview until the platform publication and complete operational journey have been verified and cutover separately approved. See [SHCU integration work](docs/development/work/ECOSYSTEM-STABILIZATION.md) for the implementation boundary and first publication check. The [canonical assignment](https://github.com/bryanhkelly/becomuna/pull/187) is being integrated in Becomuna; SC-03 remains the permanent acceptance scenario.
+SHCU is now the fourth repository in the owner-authorized WS-ECOSYSTEM-STABILIZATION assignment. This static website remains the stakeholder preview until the platform publication and complete operational journey have been verified and cutover separately approved. See [SHCU integration work](docs/development/work/ECOSYSTEM-STABILIZATION.md) for the implementation boundary and first publication check. The [canonical assignment](https://github.com/bryanhkelly/becomuna/pull/187) is merged in Becomuna; SC-03 remains the permanent acceptance scenario.
+
+The actual SHCU tenant will use production `becomuna_v1`, with pending migrations executed separately by the owner. [Source-backed website and brand draft](docs/development/work/SHCU-WEBSITE-BRAND-DRAFT.md) prepares the existing website for the Launch Studio workflow without changing the preview.
