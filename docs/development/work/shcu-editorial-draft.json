@@ -1,0 +1,422 @@
+{
+  "format": "website-templates-website/v1",
+  "id": "shcu-editorial-draft",
+  "version": "0.1.0",
+  "name": "South Hayward Community University",
+  "notice": "Editorial review draft from the existing SHCU preview. Not approved for publication. Programs, schedules, staff, registration and affiliations must be confirmed.",
+  "tagline": "Learn • Grow • Thrive",
+  "items": [
+    {
+      "id": "intro",
+      "kind": "article",
+      "title": "Opportunity begins with learning.",
+      "summary": "Free community education that builds health, skills, opportunity and a stronger South Hayward."
+    },
+    {
+      "id": "subject-diabetes-management",
+      "kind": "program",
+      "title": "Diabetes Management",
+      "summary": "An eight-week learning opportunity focused on diabetes management.",
+      "body": [
+        "Build knowledge and confidence for everyday health decisions.",
+        "Adults living with diabetes, family members and caregivers interested in learning more about diabetes management.",
+        "Examples of relevant learning topics. Final curriculum, schedules and registration details require confirmation."
+      ]
+    },
+    {
+      "id": "subject-artificial-intelligence",
+      "kind": "program",
+      "title": "Artificial Intelligence (AI)",
+      "summary": "A series of classes on artificial intelligence.",
+      "body": [
+        "Make sense of AI and explore what it can do for everyday life.",
+        "Adults, working professionals, older adults and anyone curious about AI, regardless of their current comfort with technology.",
+        "Examples of relevant learning topics. Final curriculum, schedules and registration details require confirmation."
+      ]
+    },
+    {
+      "id": "subject-emergency-preparedness",
+      "kind": "program",
+      "title": "Emergency Preparedness",
+      "summary": "Learn through emergency preparedness train-the-trainer classes.",
+      "body": [
+        "Help neighbors prepare for the unexpected, together.",
+        "Neighborhood volunteers, community leaders and residents interested in helping others prepare for emergencies.",
+        "Examples of relevant learning topics. Final curriculum, schedules and registration details require confirmation."
+      ]
+    },
+    {
+      "id": "subject-community-air-health",
+      "kind": "program",
+      "title": "Community Air Health Ambassadors",
+      "summary": "Classes for community air health ambassadors.",
+      "body": [
+        "Understand the air around us and help make environmental health information accessible.",
+        "Residents, community volunteers and people interested in neighborhood environmental health.",
+        "Examples of relevant learning topics. Final curriculum, schedules and registration details require confirmation."
+      ]
+    },
+    {
+      "id": "subject-small-business",
+      "kind": "program",
+      "title": "Small Business Classes",
+      "summary": "Educational opportunities for small businesses.",
+      "body": [
+        "Strengthen the knowledge behind a thriving neighborhood business.",
+        "Aspiring entrepreneurs, existing small-business owners and people exploring self-employment.",
+        "Examples of relevant learning topics. Final curriculum, schedules and registration details require confirmation."
+      ]
+    },
+    {
+      "id": "story-about",
+      "kind": "article",
+      "title": "Learning that strengthens our community.",
+      "summary": "A new community learning initiative from Glad Tidings Community Development Corporation.",
+      "body": [
+        "Education opens doors. SHCU connects residents with free learning opportunities close to home, supporting individuals, families and the community they call home.",
+        "The existing preview identifies GTCDC as a community partner. Confirm institutional relationship and public attribution before release."
+      ]
+    },
+    {
+      "id": "story-leadership",
+      "kind": "article",
+      "title": "Serving South Hayward.",
+      "summary": "Meet the people behind Glad Tidings Community Development Corporation and its commitment to community education.",
+      "body": [
+        "The existing leadership page describes GTCDC governance, not SHCU appointments. Named profiles, roles, photographs and publication consent require review before inclusion."
+      ]
+    },
+    {
+      "id": "story-community",
+      "kind": "article",
+      "title": "Learning close to home.",
+      "summary": "Our announced location is the Glad Tidings Family Life Complex.",
+      "body": [
+        "27709 Tyrrell Avenue, Hayward, California.",
+        "Confirm dates, times and class arrangements with GTCDC before traveling."
+      ]
+    },
+    {
+      "id": "story-hayward",
+      "kind": "article",
+      "title": "About Hayward",
+      "summary": "A diverse East Bay city. A shared commitment to learning, opportunity and community.",
+      "body": [
+        "Situated in Alameda County on the eastern side of San Francisco Bay, Hayward connects the Bay shoreline with the East Bay hills.",
+        "SHCU's announced initiative is free community classes close to home."
+      ]
+    },
+    {
+      "id": "story-impact",
+      "kind": "article",
+      "title": "Education that strengthens communities.",
+      "summary": "A stronger, healthier, more informed South Hayward.",
+      "body": [
+        "SHCU's free community learning initiative is designed to connect people with useful knowledge and opportunities to grow.",
+        "These are intended outcomes, not measured results."
+      ]
+    },
+    {
+      "id": "story-community-learning",
+      "kind": "article",
+      "title": "Learning has no age limit",
+      "summary": "Why locally accessible education matters at every stage of life.",
+      "body": [
+        "Learning does not end when formal schooling ends. New technology, changes in health, family responsibilities and work can create new questions at every stage of life.",
+        "Free community classes can make it easier to explore a new subject without the commitment of a full academic program."
+      ]
+    },
+    {
+      "id": "story-health-and-knowledge",
+      "kind": "article",
+      "title": "Building a healthier South Hayward",
+      "summary": "How health knowledge and community resources can support everyday decisions.",
+      "body": [
+        "Community education can help residents find reliable information, identify questions for healthcare professionals and understand the support available to them.",
+        "Community education does not replace individual medical advice."
+      ]
+    },
+    {
+      "id": "story-local-enterprise",
+      "kind": "article",
+      "title": "Investing in local entrepreneurs",
+      "summary": "Why small business education is a community opportunity.",
+      "body": [
+        "Small businesses contribute to everyday neighborhood life through services, employment and relationships.",
+        "Community-based education can provide a starting point for exploring business planning, customers, operations and reliable sources of support."
+      ]
+    },
+    {
+      "id": "story-contact",
+      "kind": "article",
+      "title": "Connect with us.",
+      "summary": "Questions about classes, community resources or visiting the Family Life Complex?",
+      "body": [
+        "For questions about the announced SHCU classes, contact GTCDC directly. Confirm authorized contact details before publication.",
+        "Registration is not yet available through the current website."
+      ]
+    },
+    {
+      "id": "learner-guide",
+      "kind": "resource",
+      "title": "Getting started",
+      "summary": "Explore the announced classes and check for confirmed participation information."
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "intent": "home",
+      "title": "Opportunity begins with learning.",
+      "items": [
+        "intro",
+        "subject-diabetes-management",
+        "subject-artificial-intelligence",
+        "subject-emergency-preparedness",
+        "subject-community-air-health",
+        "subject-small-business",
+        "story-about",
+        "story-impact",
+        "story-community-learning",
+        "story-health-and-knowledge",
+        "story-local-enterprise",
+        "story-community"
+      ]
+    },
+    {
+      "id": "programs",
+      "intent": "collection",
+      "title": "Upcoming classes",
+      "items": [
+        "subject-diabetes-management",
+        "subject-artificial-intelligence",
+        "subject-emergency-preparedness",
+        "subject-community-air-health",
+        "subject-small-business"
+      ]
+    },
+    {
+      "id": "diabetes-management",
+      "intent": "detail",
+      "title": "Diabetes Management",
+      "items": [
+        "subject-diabetes-management"
+      ]
+    },
+    {
+      "id": "artificial-intelligence",
+      "intent": "detail",
+      "title": "Artificial Intelligence (AI)",
+      "items": [
+        "subject-artificial-intelligence"
+      ]
+    },
+    {
+      "id": "emergency-preparedness",
+      "intent": "detail",
+      "title": "Emergency Preparedness",
+      "items": [
+        "subject-emergency-preparedness"
+      ]
+    },
+    {
+      "id": "community-air-health",
+      "intent": "detail",
+      "title": "Community Air Health Ambassadors",
+      "items": [
+        "subject-community-air-health"
+      ]
+    },
+    {
+      "id": "small-business",
+      "intent": "detail",
+      "title": "Small Business Classes",
+      "items": [
+        "subject-small-business"
+      ]
+    },
+    {
+      "id": "about",
+      "intent": "editorial",
+      "title": "Learning that strengthens our community.",
+      "items": [
+        "story-about"
+      ]
+    },
+    {
+      "id": "leadership",
+      "intent": "editorial",
+      "title": "Serving South Hayward.",
+      "items": [
+        "story-leadership"
+      ]
+    },
+    {
+      "id": "community",
+      "intent": "editorial",
+      "title": "Learning close to home.",
+      "items": [
+        "story-community"
+      ]
+    },
+    {
+      "id": "hayward",
+      "intent": "editorial",
+      "title": "About Hayward",
+      "items": [
+        "story-hayward"
+      ]
+    },
+    {
+      "id": "impact",
+      "intent": "editorial",
+      "title": "Education that strengthens communities.",
+      "items": [
+        "story-impact"
+      ]
+    },
+    {
+      "id": "community-learning",
+      "intent": "editorial",
+      "title": "Learning has no age limit",
+      "items": [
+        "story-community-learning"
+      ]
+    },
+    {
+      "id": "health-and-knowledge",
+      "intent": "editorial",
+      "title": "Building a healthier South Hayward",
+      "items": [
+        "story-health-and-knowledge"
+      ]
+    },
+    {
+      "id": "local-enterprise",
+      "intent": "editorial",
+      "title": "Investing in local entrepreneurs",
+      "items": [
+        "story-local-enterprise"
+      ]
+    },
+    {
+      "id": "contact",
+      "intent": "editorial",
+      "title": "Connect with us.",
+      "items": [
+        "story-contact"
+      ]
+    },
+    {
+      "id": "getting-started",
+      "intent": "information",
+      "title": "Your next chapter starts here.",
+      "items": [
+        "learner-guide"
+      ],
+      "questions": [
+        {
+          "question": "How much do classes cost?",
+          "answer": "The five announced offerings are free; confirm current availability with GTCDC."
+        },
+        {
+          "question": "When can I register?",
+          "answer": "Specific class registration information will be shared through GTCDC. Registration is not yet available through this website."
+        },
+        {
+          "question": "Are these degree programs?",
+          "answer": "The announced offerings are community education classes, not represented as accredited academic degree or credit-bearing programs."
+        },
+        {
+          "question": "Can I ask about accessibility or accommodations?",
+          "answer": "Contact GTCDC to discuss your needs and confirm available arrangements before attending."
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "intent": "collection",
+      "title": "News & perspectives",
+      "items": [
+        "story-community-learning",
+        "story-health-and-knowledge",
+        "story-local-enterprise"
+      ]
+    },
+    {
+      "id": "search",
+      "intent": "search",
+      "title": "Search",
+      "items": [],
+      "query": "",
+      "expectedItemIds": []
+    }
+  ],
+  "nav": [
+    {
+      "id": "home"
+    },
+    {
+      "id": "about",
+      "children": [
+        {
+          "id": "leadership"
+        }
+      ]
+    },
+    {
+      "id": "programs",
+      "children": [
+        {
+          "id": "getting-started"
+        },
+        {
+          "id": "diabetes-management"
+        },
+        {
+          "id": "artificial-intelligence"
+        },
+        {
+          "id": "emergency-preparedness"
+        },
+        {
+          "id": "community-air-health"
+        },
+        {
+          "id": "small-business"
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "children": [
+        {
+          "id": "hayward"
+        },
+        {
+          "id": "impact"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "children": [
+        {
+          "id": "community-learning"
+        },
+        {
+          "id": "health-and-knowledge"
+        },
+        {
+          "id": "local-enterprise"
+        }
+      ]
+    },
+    {
+      "id": "contact"
+    },
+    {
+      "id": "search"
+    }
+  ]
+}

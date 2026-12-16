@@ -37,3 +37,7 @@ Use SC-03 for establishment, publication, authorized staff, catalog, application
 ## Draft content preparation
 
 [Website and brand source draft](SHCU-WEBSITE-BRAND-DRAFT.md) maps actual existing preview copy to the canonical Launch brief fields, with approval, asset and navigation gaps kept explicit. It is not an upload schema, competing catalog or new website renderer. Production migration remains owner-operated; no production writes during this preparation.
+
+## Complete IA draft rehearsal
+
+The declarative [website draft](shcu-editorial-draft.json) and [brand draft](shcu-brand-draft.json) use the existing Website Templates reference format. All 19 legacy HTML paths are represented; this is abridged editorial content, not a complete copy or approved publication. The exact pinned reference checkout can be used with `node docs/development/work/check-shcu-render.mjs /path/to/website-templates` to check every product pack and page at 320 and 1280 pixels using the existing renderer and shell validator. No second renderer, registry or production loader is added. The actual renderer rehearsal is pending; source path and content-reference integrity were checked at authoring. Review copy, secondary gold accent, assets, named leadership, metadata, search, and live transactional links independently. Existing template components may still emit research copy or media; do not publish draft output. No production records or static HTML changed.

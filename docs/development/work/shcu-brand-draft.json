@@ -1,0 +1,11 @@
+{
+  "format": "website-templates-brand/v1",
+  "id": "shcu-editorial-draft-brand",
+  "version": "0.1.0",
+  "typography": "formal-serif",
+  "colors": {
+    "ink": "#29213b",
+    "canvas": "#ffffff",
+    "accent": "#31065c"
+  }
+}
