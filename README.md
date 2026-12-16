@@ -38,3 +38,7 @@ Replaced the homepage hero with a compact editorial campaign layout, an illustra
 
 ## Approved homepage artwork
 The final user-supplied campaign reference was cropped to its photographic content (1092×519 WebP) so all website text, navigation and controls remain real HTML. Upload the supplied `shcu-hero.webp` to the repository root. The homepage now references that filename and keeps the previous temporary photograph only as a loading-error fallback until the binary asset is present. The intended artwork is AI-generated promotional imagery, not a record of an actual SHCU event. No other pages are modified.
+
+## Becomuna institutional integration
+
+SHCU is now the fourth repository in the owner-authorized WS-ECOSYSTEM-STABILIZATION assignment. This static website remains the stakeholder preview until the platform publication and complete operational journey have been verified and cutover separately approved. See [SHCU integration work](docs/development/work/ECOSYSTEM-STABILIZATION.md) for the implementation boundary and first publication check. The [canonical assignment](https://github.com/bryanhkelly/becomuna/pull/187) is being integrated in Becomuna; SC-03 remains the permanent acceptance scenario.
