@@ -1,6 +1,6 @@
 # WS-ECOSYSTEM-STABILIZATION — SHCU institutional implementation
 
-The owner authorized inclusion of this repository in the existing cross-repository assignment. Follow the canonical [Becomuna execution brief](https://github.com/bryanhkelly/becomuna/blob/main/docs/development/intake/ecosystem-stabilization/EXECUTION-BRIEF.md) (section 7 proposed in [PR #187](https://github.com/bryanhkelly/becomuna/pull/187)) and [SC-03](https://github.com/bryanhkelly/becomuna/blob/main/docs/scenarios/03-SOUTH-HAYWARD-UNIVERSITY.md). Do not create a competing project or acceptance register. Current main 75b0ae405eea152e6fb1e5ed61f9f0d9ef9847cc is an editorial preview, not an accepted production university.
+The owner authorized inclusion of this repository in the existing cross-repository assignment. Follow the canonical [Becomuna execution brief](https://github.com/bryanhkelly/becomuna/blob/main/docs/development/intake/ecosystem-stabilization/EXECUTION-BRIEF.md) (section 7 proposed in [PR #187](https://github.com/bryanhkelly/becomuna/pull/187)) and [SC-03](https://github.com/bryanhkelly/becomuna/blob/main/docs/scenarios/03-SOUTH-HAYWARD-UNIVERSITY.md). Do not create a competing project or acceptance register. Current main is an editorial preview (see the dated checkpoints below for exact revisions), not an accepted production university.
 
 ## Integration boundary
 
@@ -71,3 +71,14 @@ Use the existing Organizations / organization / site settings experiences. Launc
 Confirm no duplicate institution before creating it. Create the organization, select its authorized workspace, create the community-learning operation, create its site, then read each independently through the canonical SDK. Record real organization, operation and site UUIDs in the authorized workspace/acceptance evidence, not as hardcoded public catalog identifiers. If the workflow stops after an accepted command, reopen the existing record instead of issuing a new create.
 
 Set approved contact, branding, staff and facilities via standard settings as these capabilities become available. Use the source-backed editorial and brand draft for website preparation; do not publish any of the five subjects as open registration until an authorized offering, deployment, class, registration window and site association exist. Confirm scheduling, instructor, capacity and completion requirements separately. Then execute SC-03 and exact public publication readback. No production mutations or public site changes occurred during this checkpoint.
+
+## Coordination reset smoke checkpoint — 2026-12-17
+
+Source: SHCU main `e763ee7` (the renderer rehearsal branch is already merged into it; its branch is queued for owner-run deletion). Integration coordinator: product owner, recorded in Becomuna `STATE.json` `integrationCoordinator`.
+
+- **Static deployment.** `https://shcu.bryanhkelly.workers.dev`: all 19 HTML pages return 200 after the platform's 307 clean-URL redirect, and each body is byte-identical to main. `styles.css`, `site.js`, `favicon.svg` and `shcu-hero.webp` are byte-identical. Every internal `.html` link resolves to a file in main. An unknown path returns 404.
+- **Public hostname.** `shcu.aepistle.com` did not complete a TLS connection (the connection was reset). This is consistent with the table above, which lists the hostname as proposed only. No cutover is implied.
+- **Renderer integration.** `check-shcu-render.mjs` passes against the pinned Website Templates `0936c80`: 19 pages, 11 packs, 418 static shell checks at 320 and 1280, zero failures. An unrecorded scratch run against Website Templates main `136004a` (renderer 1.16.0), with only the pin substituted, also passes with the same counts. The pin is unchanged; move it only with renderer 1.17.0 acceptance.
+- **Platform integration.** Not established. Production `becomuna_v1`, whose ledger matches Becomuna main through `0106`, contains no SHCU organization or site. The owner-operated establishment above remains the gate, and `check-institution-publication.mjs` cannot run until a real website identifier exists.
+
+This is static deployment and rehearsal evidence. It is not visual, accessibility, publication or SC-03 acceptance.
