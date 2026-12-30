@@ -93,3 +93,9 @@ The owner directed that the pages preventing rendering be fixed. Against the ren
 - **Shared design gap.** Campus, folio and heritage do not link the highlighted first entry of any collection page, so on those Diabetes Management is reached from the menu. This belongs to Website Templates.
 
 The static preview, including its own search page, is unchanged. The draft is still not approved for publication, and its `notice` still says so.
+
+### Menu labels
+
+A page's title is also its menu label, so six headline titles are now short ones ("About SHCU", "Leadership", "Our community", "Community impact", "Contact", "Getting started"). The home page keeps its headline, and is reached from the name rather than a menu entry. Its first card, which repeated that headline and summary, is gone.
+
+Becomuna can now bring these files in on Website and brand. A rehearsal on a disposable database saved, approved and published them, and opened them at a default address. Nothing was created in production.

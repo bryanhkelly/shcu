@@ -281,7 +281,6 @@
       "intent": "home",
       "title": "Opportunity begins with learning.",
       "items": [
-        "intro",
         "subject-diabetes-management",
         "subject-artificial-intelligence",
         "subject-emergency-preparedness",
@@ -351,7 +350,7 @@
     {
       "id": "about",
       "intent": "editorial",
-      "title": "Learning that strengthens our community.",
+      "title": "About SHCU",
       "items": [
         "story-about"
       ]
@@ -359,7 +358,7 @@
     {
       "id": "leadership",
       "intent": "editorial",
-      "title": "Serving South Hayward.",
+      "title": "Leadership",
       "items": [
         "story-leadership"
       ]
@@ -367,7 +366,7 @@
     {
       "id": "community",
       "intent": "editorial",
-      "title": "Learning close to home.",
+      "title": "Our community",
       "items": [
         "story-community"
       ]
@@ -383,7 +382,7 @@
     {
       "id": "impact",
       "intent": "editorial",
-      "title": "Education that strengthens communities.",
+      "title": "Community impact",
       "items": [
         "story-impact"
       ]
@@ -415,7 +414,7 @@
     {
       "id": "contact",
       "intent": "contact",
-      "title": "Connect with us.",
+      "title": "Contact",
       "items": [
         "story-contact"
       ],
@@ -424,7 +423,7 @@
     {
       "id": "getting-started",
       "intent": "information",
-      "title": "Your next chapter starts here.",
+      "title": "Getting started",
       "items": [
         "learner-guide"
       ],
@@ -480,9 +479,6 @@
     }
   ],
   "nav": [
-    {
-      "id": "home"
-    },
     {
       "id": "about",
       "children": [
