@@ -459,10 +459,23 @@
     },
     {
       "id": "search",
-      "intent": "search",
-      "title": "Search SHCU",
-      "items": [],
-      "query": "",
+      "intent": "collection",
+      "title": "Find information",
+      "items": [
+        "subject-diabetes-management",
+        "subject-artificial-intelligence",
+        "subject-emergency-preparedness",
+        "subject-community-air-health",
+        "subject-small-business",
+        "story-about",
+        "story-leadership",
+        "story-community",
+        "story-hayward",
+        "story-impact",
+        "story-community-learning",
+        "story-health-and-knowledge",
+        "story-local-enterprise"
+      ],
       "description": "Find classes, information and community resources."
     }
   ],

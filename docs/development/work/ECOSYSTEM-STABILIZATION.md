@@ -82,3 +82,14 @@ Source: SHCU main `e763ee7` (the renderer rehearsal branch is already merged int
 - **Platform integration.** Not established. Production `becomuna_v1`, whose ledger matches Becomuna main through `0106`, contains no SHCU organization or site. The owner-operated establishment above remains the gate, and `check-institution-publication.mjs` cannot run until a real website identifier exists.
 
 This is static deployment and rehearsal evidence. It is not visual, accessibility, publication or SC-03 acceptance.
+
+## Draft renders on the served renderer — 2026-12-30
+
+The owner directed that the pages preventing rendering be fixed. Against the renderer Becomuna serves (Website Templates `57b05eb`, 1.23.0), only `search` still failed: that renderer refuses the search component because nothing operational is connected to it. `getting-started` already rendered, with its four questions and no demonstration copy.
+
+- **Search.** The page keeps its `search` path and is now a browsable collection, "Find information", of the five subjects and eight articles that have their own pages, with the existing summaries. It makes no claim to search. Restore a search page when the platform offers one.
+- **Rehearsal pin.** `check-shcu-render.mjs` now targets `57b05eb`. The old pin accepted the page the served renderer refuses.
+- **Evidence.** The rehearsal passes: 19 pages, 11 packs, 418 static shell checks, zero failures. Becomuna's `ecosystem:check` passes all four SHCU checks. In Chromium, in a script-free sandboxed frame, every link on the new page opened its page in all 11 packs.
+- **Shared design gap.** Campus, folio and heritage do not link the highlighted first entry of any collection page, so on those Diabetes Management is reached from the menu. This belongs to Website Templates.
+
+The static preview, including its own search page, is unchanged. The draft is still not approved for publication, and its `notice` still says so.

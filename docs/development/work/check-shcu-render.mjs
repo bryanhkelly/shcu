@@ -8,7 +8,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, '../../..');
 const templates = process.argv[2] && resolve(process.argv[2]);
 assert.ok(templates, 'Pass an existing Website Templates checkout.');
-const expectedRevision = '0936c8099f23cd44eef2a5049927ee310dbff0a4';
+const expectedRevision = '57b05ebbd3709ebe3d98f7087b194b39a1589e00';
 const git = (...args) => execFileSync('git', ['-C', templates, ...args], { encoding: 'utf8' }).trim();
 assert.equal(git('rev-parse', 'HEAD'), expectedRevision, 'Unexpected reference revision.');
 assert.equal(git('status', '--porcelain'), '', 'Reference checkout must be clean.');
